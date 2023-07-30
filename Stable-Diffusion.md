@@ -45,6 +45,7 @@ Source:
 
 Different models with helpful prompts to achieve nice outputs
 
+ * https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/tree/main (Stable Release!)
  * [https://huggingface.co/stablediffusionapi/anything-v5](https://huggingface.co/stablediffusionapi/anything-v5)
 
 
@@ -64,7 +65,9 @@ Add the artist to your prompt with `..., art by [artist name]`
 
 **Negative**
 
-`painting, extra fingers, mutated hands, poorly drawn hands, poorly drawn face, deformed, ugly, blurry, bad anatomy, bad proportions, extra limbs, cloned face, skinny, glitchy, double torso, extra arms, extra hands, mangled fingers, missing lips, ugly face, distorted face, extra legs, anime`
+Here's some negative prompts. which can be used as base to get better results
+
+`painting, extra fingers, mutated hands, poorly drawn hands, poorly drawn face, deformed, ugly, blurry, bad anatomy, bad proportions, extra limbs, cloned face, skinny, glitchy, double torso, extra arms, extra hands, mangled fingers, missing lips, ugly face, distorted face, extra legs, deformed fingers, deformed hands, worst quality, normal quality, watermarks, bad focus, tripod, short legs, weird legs`
 
 
 
