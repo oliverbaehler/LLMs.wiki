@@ -35,6 +35,15 @@ Add predefined Styles to `styles.csv`:
 "Style: pixel art","pixel-art {prompt} . low-res, blocky, pixel art style, 8-bit graphics","sloppy, messy, blurry, noisy, highly detailed, ultra textured, photo, realistic"
 "Style: Texture","texture {prompt} top down close-up","ugly, deformed, noisy, blurry"
 ``` 
+Add the heading:
+
+```
+name,prompt,negative_prompt
+"Style: Enhance","breathtaking {prompt} . award-winning, professional, highly detailed","ugly, deformed, noisy, blurry, distorted, grainy"
+...
+```
+
+This way you can also add your own styles.
 
 Source:
 
