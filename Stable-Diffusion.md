@@ -43,12 +43,16 @@ Source:
 
 ## Models
 
-Different models with helpful prompts to achieve nice outputs
+Nicest Models (Ascending by date)
 
- * https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/tree/main (Stable Release!)
+ * [https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/tree/main (Stable Release!)](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/tree/main)
+ * https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0/tree/main
+ * [https://civitai.com/models/112902?modelVersionId=126688](https://civitai.com/models/112902?modelVersionId=126688)
  * [https://huggingface.co/stablediffusionapi/anything-v5](https://huggingface.co/stablediffusionapi/anything-v5)
 
+Organisations:
 
+* https://huggingface.co/stabilityai
 
 ## Prompts
 
