@@ -51,35 +51,20 @@ Different models with helpful prompts to achieve nice outputs
 
 ## Prompts
 
+The following example shows outputs by Artist styles:
+
+ * https://clio.so/rabbitsxl
+
+Add the artist to your prompt with `..., art by [artist name]`
+
 ### General
 
 **Descriptive**
 
-Anime avatars
-
 
 **Negative**
 
-
-Anime avatars
-
 `painting, extra fingers, mutated hands, poorly drawn hands, poorly drawn face, deformed, ugly, blurry, bad anatomy, bad proportions, extra limbs, cloned face, skinny, glitchy, double torso, extra arms, extra hands, mangled fingers, missing lips, ugly face, distorted face, extra legs, anime`
-
-
- 
-
-
-
-## Examples
-
-
-
-
-
-
-
-
-
 
 
 
