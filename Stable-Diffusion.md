@@ -4,16 +4,11 @@ Local implementations for https://stablediffusionweb.com/
 
 ## Setup
 
-I always prefer to run stuff in docker containers
+Available User Interfaces:
 
-
-
-
-
-
-
-
-
+  * https://github.com/comfyanonymous/ComfyUI
+  * https://github.com/easydiffusion/easydiffusion
+  * https://github.com/AUTOMATIC1111/stable-diffusion-webui
 
 
 ## Models
